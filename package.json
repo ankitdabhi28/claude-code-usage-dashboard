@@ -1,5 +1,5 @@
 {
-  "name": "ccusage-dashboard",
+  "name": "claude-code-usage-dashboard",
   "version": "1.0.0",
   "private": true,
   "dependencies": {
